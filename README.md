@@ -12,7 +12,7 @@ verdict a reconciled surface maps to.
 ## Install
 
 ```sh
-npm install @bounded-systems/surface-sync @bounded-systems/disposition
+npx jsr add @bounded-systems/surface-sync @bounded-systems/disposition
 ```
 
 ## Usage
