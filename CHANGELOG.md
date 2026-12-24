@@ -1,5 +1,12 @@
 # @bounded-systems/surface-sync
 
+## 0.2.1
+
+### Patch Changes
+
+- 8761c4e: Document the public API, and re-export the `Disposition` type from `@bounded-systems/disposition`.
+- 5d851dd: Pin `@bounded-systems/disposition` to `^0.3.0`.
+
 ## 0.2.0
 
 ### Minor Changes
