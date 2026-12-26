@@ -243,7 +243,9 @@ export function computeSurfaceSync(args: {
       }
     }
 
-    if (mode === "backfill" || mode === "full") {
+    // A merged unit (PR completed) is never backfilled: re-creating its
+    // branch, worktree or remote branch would bring merged work back to life.
+    if ((mode === "backfill" || mode === "full") && !prCompleted) {
       const authorityActive =
         authority === "issue"
           ? issueFeatureEnabled && issueStatus === "dirty"
