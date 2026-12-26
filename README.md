@@ -1,7 +1,7 @@
 # @bounded-systems/surface-sync
 
 The type ontology for work-unit change-detection — the shared vocabulary for
-reconciling a unit's state across GitHub, the branch, the worktree, tmux, and
+reconciling a unit's state across GitHub, the branch, the worktree, and
 beads.
 
 This package is mostly types: the surfaces a work unit presents on, the shape of
@@ -19,7 +19,7 @@ npx jsr add @bounded-systems/surface-sync @bounded-systems/disposition
 
 ```ts
 import type {
-  // surface — the places a unit shows up (GH / branch / worktree / tmux / beads)
+  // surface — the places a unit shows up (GH / branch / worktree / beads)
   // action, routing, transform — how a detected change is classified and applied
   // result, snapshot, scope — the reconciliation outputs
 } from "@bounded-systems/surface-sync";
